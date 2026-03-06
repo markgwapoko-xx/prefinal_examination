@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">MyWalletApp</string>
+    <string name="welcome_text">Welcome, TULALIAN</string>
+    <string name="wallet">Wallet</string>
+    <string name="savings">Savings</string>
+    <string name="credit_card">Credit Card</string>
+    <string name="load">Load</string>
+    <string name="wallet_balance">Wallet Balance</string>
+    <string name="amount_balance">₱2,000,000</string>
+    <string name="cash_in">android:text="@string/cash_in"</string>
+    <string name="send">Send</string>
+    <string name="bank_transfer">Bank Transfer</string>
+    <string name="raffle_promo">Raffle Promo</string>
+    <string name="crypto">Crypto</string>
+    <string name="refer_and_earn">Refer and Earn</string>
+    <string name="bills">Bills</string>
+    <string name="shopping">Shopping</string>
+    <string name="more">More</string>
+    <string name="show_my_qr_code">Show My QR Code</string>
+</resources>
